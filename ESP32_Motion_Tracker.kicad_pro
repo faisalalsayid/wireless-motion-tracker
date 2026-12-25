@@ -528,7 +528,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "PCB_Images/",
+      "plot": "Gerbers_export/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -665,7 +665,7 @@
         "uuid": "ea036175-d0e0-4b50-bec3-27f154fa2a72"
       }
     ],
-    "used_designators": "#FLG1,J1,U1-2",
+    "used_designators": "#FLG1,J1,R1,U1-2",
     "variants": []
   },
   "sheets": [
