@@ -1267,16 +1267,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "J1 pin order (reference photo):\n1 VCC  2 GND  3 SCL  4 SDA  5 EDA\n6 ECL  7 AD0  8 INT  9 NCS  10 FSYNC\nR1 pulls NCS to 3V3; FSYNC tied to GND.\nI2C pull-ups assumed on reference module.\nActual module, I2C levels, pitch and\nmating remain provisional before PCB."
-		(exclude_from_sim no)
-		(at 186.436 125.222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8c6bbbbf-ecf9-4615-a611-efb2ffa2978b")
-	)
 	(no_connect
 		(at 128.27 106.68)
 		(uuid "019b85ff-0e3f-48e7-93d7-288bf058e23b")
